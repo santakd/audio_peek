@@ -22,6 +22,10 @@ spectrum of industry-standard audio formats.
   Automatically logs executions and diagnostics to:
   ./logs/audiopeek_DDMMMYYYY.log (rolling over each day).
  
+### Diagrammatic Representation
+
+![Diagram](https://github.com/santakd/audio_peek/blob/main/audio_peek.png)
+ 
 ### Sample Reports
 
                           AUDIO FILE SPECIFICATION REPORT                           
